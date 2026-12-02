@@ -156,6 +156,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
 .trail-more{display:inline-block;margin-top:.8rem;font-weight:600;color:var(--accent);text-decoration:none}
 .trail-more:hover{text-decoration:underline}
 .mark-logo{flex:none;display:grid;place-items:center;width:42px;height:42px}
+
+/* principy auditu */
+.principles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;counter-reset:p}
+.principles li{counter-increment:p;background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:1.4rem 1.3rem 1.3rem;display:grid;gap:.55rem;align-content:start;position:relative}
+.principles li::before{content:counter(p,decimal-leading-zero);font-family:var(--f-mono);font-size:var(--s-1);color:var(--accent);border-bottom:1px dashed var(--line);padding-bottom:.55rem;margin-bottom:.15rem}
+.principles p{color:var(--muted);font-size:.93rem;margin:0}
+.principles li.gain{background:var(--seal);border-color:var(--seal);color:var(--seal-fg)}
+.principles li.gain::before{content:"→";color:var(--accent);border-bottom-color:color-mix(in srgb,var(--seal-fg) 22%,transparent)}
+.principles li.gain p{color:var(--seal-muted)}
+.principles-src{margin-top:1.4rem;font-size:.85rem;color:var(--muted)}
+@media (max-width:960px){.principles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.principles{grid-template-columns:1fr;gap:.7rem}.principles li{grid-template-columns:2rem 1fr;column-gap:.6rem;row-gap:.3rem;padding:1rem 1.1rem}.principles li::before{grid-row:1/3;border-bottom:0;padding:.2rem 0 0;margin:0}}
 </style>
 </head>
 <body>
@@ -168,6 +180,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
         <li><a href="#nis2">NIS2</a></li>
         <li><a href="#sluzby">Služby</a></li>
         <li><a href="#postup">Postup</a></li>
+        <li><a href="#principy">Principy</a></li>
         <li><a href="cesta-k-isms.html">Cesta k ISMS</a></li>
         <li><a href="#o-mne">O mně</a></li>
         <li><a class="btn btn-primary" href="#kontakt">Kontakt</a></li>
@@ -271,6 +284,27 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
         <li><h3>Zpráva a plán</h3><p>Nálezy, priority a doporučená náprava.</p></li>
       </ol>
       <p style="margin-top:2rem"><a class="btn btn-ghost" href="cesta-k-isms.html">Cesta k funkčnímu ISMS v 8 krocích →</a></p>
+    </div>
+  </section>
+
+  <section id="principy">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Jak audituji</p>
+        <h2>7 principů auditu podle ISO 19011</h2>
+        <p>Audit má smysl jen tehdy, když jeho závěrům můžete věřit. Proto se řídím principy mezinárodní normy pro auditování systémů managementu.</p>
+      </div>
+      <ol class="principles">
+        <li><h3>Integrita</h3><p>Pracuji čestně a odpovědně a dodržuji profesní etiku.</p></li>
+        <li><h3>Férová prezentace</h3><p>Zjištění reportuji pravdivě, přesně a včas, včetně těch nepříjemných.</p></li>
+        <li><h3>Profesionální péče</h3><p>Postupuji pečlivě a s odborným úsudkem, ne podle šablony.</p></li>
+        <li><h3>Důvěrnost</h3><p>Informace z auditu chráním jako vlastní aktiva a nikdy je nepoužiji k jinému účelu.</p></li>
+        <li><h3>Nezávislost</h3><p>Neaudituji to, co jsem sám navrhl nebo zavedl. Díky tomu jsou závěry objektivní.</p></li>
+        <li><h3>Přístup založený na důkazech</h3><p>Každý závěr stojí na ověřitelných a doložených důkazech.</p></li>
+        <li><h3>Přístup založený na riziku</h3><p>Čas auditu věnuji hlavně oblastem s největším dopadem na vaše cíle a bezpečnost.</p></li>
+        <li class="gain"><h3>Co to znamená pro vás</h3><p>Dostanete zprávu, kterou obhájíte před vedením, NÚKIBem i certifikačním orgánem.</p></li>
+      </ol>
+      <p class="principles-src mono">ISO 19011:2018 · kap. 4 Principy auditování</p>
     </div>
   </section>
 
